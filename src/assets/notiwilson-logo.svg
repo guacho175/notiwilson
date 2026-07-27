@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="nw" x1="12" y1="20" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2f6bff"/>
+      <stop offset="0.55" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#e0218a"/>
+    </linearGradient>
+  </defs>
+  <!-- N -->
+  <path d="M20 80 V26 h13 l24 34 V26 h13 v54 h-13 L33 46 v34 z" fill="url(#nw)"/>
+  <!-- wifi arcs -->
+  <g stroke="#e0218a" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M62 30 a14 14 0 0 1 20 0"/>
+    <path d="M68 24 a23 23 0 0 1 28 0"/>
+  </g>
+</svg>

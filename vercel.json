@@ -1,0 +1,28 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/rss.xml",
+      "destination": "https://phldfvaixmwgmzvvrgmd.supabase.co/functions/v1/public-api/tech-news/rss.xml"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://phldfvaixmwgmzvvrgmd.supabase.co/functions/v1/public-api/tech-news/sitemap.xml"
+    },
+    {
+      "source": "/sitemap-news.xml",
+      "destination": "https://phldfvaixmwgmzvvrgmd.supabase.co/functions/v1/public-api/tech-news/sitemap-news.xml"
+    },
+    {
+      "source": "/api/public/:path*",
+      "destination": "https://phldfvaixmwgmzvvrgmd.supabase.co/functions/v1/public-api/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

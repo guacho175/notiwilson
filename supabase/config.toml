@@ -1,0 +1,75 @@
+project_id = "phldfvaixmwgmzvvrgmd"
+
+[auth]
+site_url = "https://notiwilson.orbynexdigital.cl"
+additional_redirect_urls = [
+  "https://notiwilson.orbynexdigital.cl/**",
+  "https://notiwilson.vercel.app/**",
+  "https://smart-feed-reporter.175galindez.workers.dev/**",
+  "https://smart-feed-reporter-staging.175galindez.workers.dev/**",
+  "http://127.0.0.1:5173/**",
+  "http://127.0.0.1:8080/**",
+]
+
+[auth.email]
+enable_confirmations = true
+max_frequency = "1m"
+otp_length = 8
+
+[auth.mfa.totp]
+enroll_enabled = true
+verify_enabled = true
+
+[storage.vector]
+enabled = false
+
+[functions.edge-spike]
+verify_jwt = true
+
+[functions.public-api]
+verify_jwt = false
+
+[functions.newsletter-subscriptions]
+verify_jwt = false
+
+[functions.report-orchestrator]
+verify_jwt = true
+
+[functions.report-worker]
+verify_jwt = true
+
+[functions.topic-orchestrator]
+verify_jwt = true
+
+[functions.topic-worker]
+verify_jwt = true
+
+[functions.tech-editorial-worker]
+verify_jwt = true
+
+[functions.tech-editorial-orchestrator]
+verify_jwt = true
+
+[functions.image-worker]
+verify_jwt = true
+
+[functions.promotion-worker]
+verify_jwt = true
+
+[functions.telegram-worker]
+verify_jwt = true
+
+[functions.newsletter-orchestrator]
+verify_jwt = true
+
+[functions.newsletter-worker]
+verify_jwt = true
+
+[functions.admin-api]
+verify_jwt = false
+
+[functions.editorial-api]
+verify_jwt = false
+
+[functions.schedule-dispatcher]
+verify_jwt = true
